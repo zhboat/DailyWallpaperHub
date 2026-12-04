@@ -43,8 +43,13 @@
 <table width="100%">
 <tr><th width="15%">日期</th><th width="42%">Bing 🔍</th><th width="42%">Unsplash 📷</th></tr>
 <tr>
-<td align="center"><b>2026-12-03</b></td>
+<td align="center"><b>2026-12-04</b></td>
 <td align="center" valign="top"><small>-</small></td>
+<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-04/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-04/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>a black and white photo of a river running through a valley</small></td>
+</tr>
+<tr>
+<td align="center"><b>2026-12-03</b></td>
+<td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-03/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-03/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>让野外的斑点身影长存</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-03/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-03/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>green grass field under blue sky during daytime</small></td>
 </tr>
 <tr>
@@ -86,11 +91,6 @@
 <td align="center"><b>2026-11-25</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-11/2026-11-25/image.jpg"><img src="docs/wallpapers/bing/2026-11/2026-11-25/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>彩虹落下的地方</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-11/2026-11-25/image.jpg"><img src="docs/wallpapers/unsplash/2026-11/2026-11-25/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>a mountain covered in clouds and trees on a cloudy day</small></td>
-</tr>
-<tr>
-<td align="center"><b>2026-11-24</b></td>
-<td align="center" valign="top"><a href="docs/wallpapers/bing/2026-11/2026-11-24/image.jpg"><img src="docs/wallpapers/bing/2026-11/2026-11-24/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>美国西南部的一场雪</small></td>
-<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-11/2026-11-24/image.jpg"><img src="docs/wallpapers/unsplash/2026-11/2026-11-24/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>green trees near body of water during daytime</small></td>
 </tr>
 </table>
 <!-- WALLPAPER_INDEX_END -->
