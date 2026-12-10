@@ -1,6 +1,15 @@
 {
   "wallpapers": [
     {
+      "date": "2026-12-10",
+      "title": "a lush green valley surrounded by mountains",
+      "source": "unsplash",
+      "fileSize": 1062283,
+      "resolution": "5472x3648",
+      "image": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2026-12/2026-12-10/image.jpg",
+      "thumb": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2026-12/2026-12-10/thumb.jpg"
+    },
+    {
       "date": "2026-12-09",
       "title": "A bunch of trees",
       "source": "unsplash",
@@ -8,6 +17,15 @@
       "resolution": "4192x2358",
       "image": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2026-12/2026-12-09/image.jpg",
       "thumb": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2026-12/2026-12-09/thumb.jpg"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "荒野的呼吸",
+      "source": "bing",
+      "fileSize": 334457,
+      "resolution": "1920x1080",
+      "image": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/bing/2026-12/2026-12-09/image.jpg",
+      "thumb": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/bing/2026-12/2026-12-09/thumb.jpg"
     },
     {
       "date": "2026-12-08",
