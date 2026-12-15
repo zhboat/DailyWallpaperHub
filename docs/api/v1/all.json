@@ -1,6 +1,15 @@
 {
   "wallpapers": [
     {
+      "date": "2026-12-15",
+      "title": "a view of the mountains from the top of a hill",
+      "source": "unsplash",
+      "fileSize": 1038068,
+      "resolution": "4032x3024",
+      "image": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2026-12/2026-12-15/image.jpg",
+      "thumb": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2026-12/2026-12-15/thumb.jpg"
+    },
+    {
       "date": "2026-12-14",
       "title": "green trees beside lake under blue sky during daytime",
       "source": "unsplash",
@@ -8,6 +17,15 @@
       "resolution": "4592x2462",
       "image": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2026-12/2026-12-14/image.jpg",
       "thumb": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2026-12/2026-12-14/thumb.jpg"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "黑森林中的璀璨灯火",
+      "source": "bing",
+      "fileSize": 339339,
+      "resolution": "1920x1080",
+      "image": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/bing/2026-12/2026-12-14/image.jpg",
+      "thumb": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/bing/2026-12/2026-12-14/thumb.jpg"
     },
     {
       "date": "2026-12-13",
