@@ -43,6 +43,11 @@
 <table width="100%">
 <tr><th width="15%">日期</th><th width="42%">Bing 🔍</th><th width="42%">Unsplash 📷</th></tr>
 <tr>
+<td align="center"><b>2026-12-28</b></td>
+<td align="center" valign="top"><small>-</small></td>
+<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-28/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-28/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>A winding path through a lush green park with trees</small></td>
+</tr>
+<tr>
 <td align="center"><b>2026-12-27</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-27/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-27/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>砂岩上的雕刻</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-27/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-27/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>green trees near mountain under cloudy sky during daytime</small></td>
@@ -86,11 +91,6 @@
 <td align="center"><b>2026-12-19</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-19/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-19/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>温暖极夜</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-19/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-19/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>snow covered trees and mountains during daytime</small></td>
-</tr>
-<tr>
-<td align="center"><b>2026-12-18</b></td>
-<td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-18/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-18/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>黑白相映的冬天</small></td>
-<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-18/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-18/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>A large rock formation in the middle of a desert</small></td>
 </tr>
 </table>
 <!-- WALLPAPER_INDEX_END -->
