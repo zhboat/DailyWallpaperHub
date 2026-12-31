@@ -43,6 +43,11 @@
 <table width="100%">
 <tr><th width="15%">日期</th><th width="42%">Bing 🔍</th><th width="42%">Unsplash 📷</th></tr>
 <tr>
+<td align="center"><b>2026-12-31</b></td>
+<td align="center" valign="top"><small>-</small></td>
+<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-31/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-31/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>green trees under white clouds during daytime</small></td>
+</tr>
+<tr>
 <td align="center"><b>2026-12-30</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-30/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-30/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>再见，2026！</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-30/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-30/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>A large rock formation in the middle of a desert</small></td>
@@ -86,11 +91,6 @@
 <td align="center"><b>2026-12-22</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-22/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-22/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>披上璀璨灯饰</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-22/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-22/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>We could take a 5-minute walk from our Airbnb to visit the Banasura Sagar lake. It was a routine on most evenings. And during sunset, along with the mist, the mountains, and calm water, it would form the most beautiful and picturesque moment. </small></td>
-</tr>
-<tr>
-<td align="center"><b>2026-12-21</b></td>
-<td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-21/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-21/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>最长之夜的金色光芒</small></td>
-<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-21/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-21/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>green grass field near trees and mountain during daytime</small></td>
 </tr>
 </table>
 <!-- WALLPAPER_INDEX_END -->
