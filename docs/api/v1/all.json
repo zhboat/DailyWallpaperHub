@@ -1,6 +1,15 @@
 {
   "wallpapers": [
     {
+      "date": "2027-01-02",
+      "title": "a black and white photo of a river running through a valley",
+      "source": "unsplash",
+      "fileSize": 1057218,
+      "resolution": "4496x3000",
+      "image": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2027-01/2027-01-02/image.jpg",
+      "thumb": "https://cnb.cool/deepalhome/SyncPic/-/git/raw/main/docs/wallpapers/unsplash/2027-01/2027-01-02/thumb.jpg"
+    },
+    {
       "date": "2027-01-01",
       "title": "Bic's mountain line during exceptional lighting.",
       "source": "unsplash",
